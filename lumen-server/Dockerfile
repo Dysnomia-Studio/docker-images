@@ -29,8 +29,8 @@ ADD https://github.com/L-U-M-E-N/Lumen.Modules.Enedis/releases/download/6.2.0/Lu
 RUN unzip Lumen.Modules.Enedis-6.2.0.zip -d out/modules/Lumen.Modules.Enedis-6.2.0/
 
 ## Modules - EnergyConsumption
-ADD https://github.com/L-U-M-E-N/Lumen.Modules.EnergyConsumption/releases/download/6.2.0/Lumen.Modules.EnergyConsumption-6.2.0.zip Lumen.Modules.EnergyConsumption-6.2.0.zip
-RUN unzip Lumen.Modules.EnergyConsumption-6.2.0.zip -d out/modules/Lumen.Modules.EnergyConsumption-6.2.0/
+ADD https://github.com/L-U-M-E-N/Lumen.Modules.EnergyConsumption/releases/download/6.2.1/Lumen.Modules.EnergyConsumption-6.2.1.zip Lumen.Modules.EnergyConsumption-6.2.1.zip
+RUN unzip Lumen.Modules.EnergyConsumption-6.2.1.zip -d out/modules/Lumen.Modules.EnergyConsumption-6.2.1/
 
 ## Modules - FocusStats
 ADD https://github.com/L-U-M-E-N/Lumen.Modules.FocusStats/releases/download/6.2.0/Lumen.Modules.FocusStats-6.2.0.zip Lumen.Modules.FocusStats-6.2.0.zip
