@@ -1,4 +1,4 @@
-FROM sonarqube:26.10.0.133078-community
+FROM sonarqube:26.12.0.136340-community
 
 # Install plugins
 ADD https://github.com/mc1arke/sonarqube-community-branch-plugin/releases/download/26.10.0/sonarqube-community-branch-plugin-26.10.0.jar /opt/sonarqube/extensions/plugins/
